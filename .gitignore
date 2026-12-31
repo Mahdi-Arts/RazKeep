@@ -1,0 +1,15 @@
+/target/
+.env
+.env.*
+*.kdbx
+*.2fas
+*.otp
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+*backup*.zip
+*.log
